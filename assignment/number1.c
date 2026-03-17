@@ -1,4 +1,4 @@
-//Write a program to find the second largest element in an array.
+//1.Write a program to find the second largest element in an array.
 //Name:Omisanya joshua
 //MatricNo:IFT/23/4151
 

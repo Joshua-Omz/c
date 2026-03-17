@@ -1,4 +1,7 @@
-//Write a program to rotate an array left by n positions.
+//2.Write a program to rotate an array left by n positions.
+// Name:Omisanya Joshua 
+// matricNo: IFT/23/4151
+
 
 #include<stdio.h>
 #include<stdlib.h>
