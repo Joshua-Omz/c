@@ -18,7 +18,7 @@ int main() {
 
      if(arr == NULL){
         printf("sowi memory allocation failed");
-        free(arr);
+       
         return 1;
      }
 
@@ -53,6 +53,8 @@ int main() {
         printf("%d ", arr[i]);
     }
     printf("\n");
+
+    free(arr);
 
     
 

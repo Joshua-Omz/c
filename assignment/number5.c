@@ -6,23 +6,21 @@
 #include<string.h>
 
 int main(){
-    char str[100];
-    char temp[100];
+  char str1[100];
+ 
 
-    // 1. Get both strings
-    printf("Enter  word : ");
-    scanf("%s", str);
+  printf("input the word: ");
+  scanf("%s", &str1);
 
-   int len = strlen(str);
-   //2.Compare characters from the outside
-  for(int i  = 0 ; i < len; i++){
-    if(str[0]!=str[len - 1-i]){
-         printf("Not a palindrome!\n");
-         return 0;
-    }
+ int len = strlen(str1);
+ for(int i = 0 ; i < len/2 ; i++){
+  if (str1[i] != str1[len - 1 -i]){
+  printf("%s is not a palindrome \n",str1);
+  return 0;
+ }
+}
 
-  }
-   // 3.If it makes it through the loop , 
-  printf("Palindrome!\n");
-    return 0;
+ printf("%s is a palindrome ", str1);
+ return 0;
+
 }
