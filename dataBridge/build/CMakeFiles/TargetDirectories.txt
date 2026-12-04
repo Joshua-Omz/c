@@ -1,0 +1,3 @@
+/home/joshua101/Documents/400level folder/Projects/c/dataBridge/build/CMakeFiles/databridge.dir
+/home/joshua101/Documents/400level folder/Projects/c/dataBridge/build/CMakeFiles/edit_cache.dir
+/home/joshua101/Documents/400level folder/Projects/c/dataBridge/build/CMakeFiles/rebuild_cache.dir

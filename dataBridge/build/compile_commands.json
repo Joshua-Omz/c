@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/build",
+  "command": "/usr/bin/cc  -I\"/home/joshua101/Documents/400level folder/Projects/c/dataBridge/include\" -std=gnu11 -o CMakeFiles/databridge.dir/src/main.c.o -c \"/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/main.c\"",
+  "file": "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/main.c",
+  "output": "CMakeFiles/databridge.dir/src/main.c.o"
+},
+{
+  "directory": "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/build",
+  "command": "/usr/bin/cc  -I\"/home/joshua101/Documents/400level folder/Projects/c/dataBridge/include\" -std=gnu11 -o CMakeFiles/databridge.dir/src/greeting.c.o -c \"/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/greeting.c\"",
+  "file": "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/greeting.c",
+  "output": "CMakeFiles/databridge.dir/src/greeting.c.o"
+},
+{
+  "directory": "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/build",
+  "command": "/usr/bin/cc  -I\"/home/joshua101/Documents/400level folder/Projects/c/dataBridge/include\" -std=gnu11 -o CMakeFiles/databridge.dir/src/filehandler.c.o -c \"/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/filehandler.c\"",
+  "file": "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/filehandler.c",
+  "output": "CMakeFiles/databridge.dir/src/filehandler.c.o"
+}
+]

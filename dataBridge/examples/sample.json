@@ -1,0 +1,46 @@
+{
+    "requestId": "req_98a76b54",
+    "status": "success",
+    "timestamp": "2026-12-01T22:34:00Z",
+    "isCached": false,
+    "user": {
+        "id": 1042,
+        "username": "adebayo_dev",
+        "email": "adebayo@example.com",
+        "active": true,
+        "rating": 4.85,
+        "middleName": null,
+        "roles": [
+            "admin",
+            "editor"
+        ],
+        "preferences": {
+            "theme": "dark",
+            "notifications": {
+                "email": true,
+                "sms": false
+            }
+        }
+    },
+    "items": [
+        {
+            "itemId": "item_001",
+            "name": "Mechanical Keyboard",
+            "quantity": 1,
+            "price": 129.99,
+            "tags": [
+                "electronics",
+                "peripherals"
+            ]
+        },
+        {
+            "itemId": "item_002",
+            "name": "USB-C Cable",
+            "quantity": 3,
+            "price": 9.50,
+            "tags": [
+                "accessories"
+            ]
+        }
+    ]
+}

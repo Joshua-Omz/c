@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/databridge.dir/link.d CMakeFiles/databridge.dir/src/main.c.o CMakeFiles/databridge.dir/src/greeting.c.o CMakeFiles/databridge.dir/src/filehandler.c.o -o databridge

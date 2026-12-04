@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<orderResponse requestId="req_98a76b54" status="success" cached="false">
+    <timestamp>2026-12-01T22:35:00Z</timestamp>
+    <user id="1042" active="true">
+        <username>adebayo_dev</username>
+        <email>adebayo@example.com</email>
+        <rating>4.85</rating>
+        <middleName />
+        <roles>
+            <role>admin</role>
+            <role>editor</role>
+        </roles>
+        <preferences theme="dark">
+            <notifications email="true" sms="false" />
+        </preferences>
+    </user>
+    <items count="2">
+        <item id="item_001" currency="USD">
+            <name>Mechanical Keyboard</name>
+            <quantity>1</quantity>
+            <price>129.99</price>
+            <description><![CDATA[Includes <RGB> backlighting & tactile switches.]]></description>
+            <tags>
+                <tag>electronics</tag>
+                <tag>peripherals</tag>
+            </tags>
+        </item>
+        <item id="item_002" currency="USD">
+            <name>USB-C Cable</name>
+            <quantity>3</quantity>
+            <price>9.50</price>
+            <description><![CDATA[Braided 2m cable (100W PD).]]></description>
+            <tags>
+                <tag>accessories</tag>
+            </tags>
+        </item>
+    </items>
+</orderResponse>
