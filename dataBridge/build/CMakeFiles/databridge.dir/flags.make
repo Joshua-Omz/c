@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = 
 
-C_INCLUDES = -I"/home/joshua101/Documents/400level folder/Projects/c/dataBridge/include"
+C_INCLUDES = -I"/home/joshua101/Documents/400level folder/Projects/c/dataBridge/include" -isystem /usr/include/libxml2
 
 C_FLAGS = -std=gnu11
 

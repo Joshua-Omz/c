@@ -177,6 +177,30 @@ src/greeting.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/databridge.dir/build.make CMakeFiles/databridge.dir/src/greeting.c.s
 .PHONY : src/greeting.c.s
 
+src/json_parser.o: src/json_parser.c.o
+.PHONY : src/json_parser.o
+
+# target to build an object file
+src/json_parser.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/databridge.dir/build.make CMakeFiles/databridge.dir/src/json_parser.c.o
+.PHONY : src/json_parser.c.o
+
+src/json_parser.i: src/json_parser.c.i
+.PHONY : src/json_parser.i
+
+# target to preprocess a source file
+src/json_parser.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/databridge.dir/build.make CMakeFiles/databridge.dir/src/json_parser.c.i
+.PHONY : src/json_parser.c.i
+
+src/json_parser.s: src/json_parser.c.s
+.PHONY : src/json_parser.s
+
+# target to generate assembly for a file
+src/json_parser.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/databridge.dir/build.make CMakeFiles/databridge.dir/src/json_parser.c.s
+.PHONY : src/json_parser.c.s
+
 src/main.o: src/main.c.o
 .PHONY : src/main.o
 
@@ -201,6 +225,54 @@ src/main.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/databridge.dir/build.make CMakeFiles/databridge.dir/src/main.c.s
 .PHONY : src/main.c.s
 
+src/validator.o: src/validator.c.o
+.PHONY : src/validator.o
+
+# target to build an object file
+src/validator.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/databridge.dir/build.make CMakeFiles/databridge.dir/src/validator.c.o
+.PHONY : src/validator.c.o
+
+src/validator.i: src/validator.c.i
+.PHONY : src/validator.i
+
+# target to preprocess a source file
+src/validator.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/databridge.dir/build.make CMakeFiles/databridge.dir/src/validator.c.i
+.PHONY : src/validator.c.i
+
+src/validator.s: src/validator.c.s
+.PHONY : src/validator.s
+
+# target to generate assembly for a file
+src/validator.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/databridge.dir/build.make CMakeFiles/databridge.dir/src/validator.c.s
+.PHONY : src/validator.c.s
+
+src/xml_parser.o: src/xml_parser.c.o
+.PHONY : src/xml_parser.o
+
+# target to build an object file
+src/xml_parser.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/databridge.dir/build.make CMakeFiles/databridge.dir/src/xml_parser.c.o
+.PHONY : src/xml_parser.c.o
+
+src/xml_parser.i: src/xml_parser.c.i
+.PHONY : src/xml_parser.i
+
+# target to preprocess a source file
+src/xml_parser.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/databridge.dir/build.make CMakeFiles/databridge.dir/src/xml_parser.c.i
+.PHONY : src/xml_parser.c.i
+
+src/xml_parser.s: src/xml_parser.c.s
+.PHONY : src/xml_parser.s
+
+# target to generate assembly for a file
+src/xml_parser.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/databridge.dir/build.make CMakeFiles/databridge.dir/src/xml_parser.c.s
+.PHONY : src/xml_parser.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -216,9 +288,18 @@ help:
 	@echo "... src/greeting.o"
 	@echo "... src/greeting.i"
 	@echo "... src/greeting.s"
+	@echo "... src/json_parser.o"
+	@echo "... src/json_parser.i"
+	@echo "... src/json_parser.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/validator.o"
+	@echo "... src/validator.i"
+	@echo "... src/validator.s"
+	@echo "... src/xml_parser.o"
+	@echo "... src/xml_parser.i"
+	@echo "... src/xml_parser.s"
 .PHONY : help
 
 

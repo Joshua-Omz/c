@@ -2,6 +2,8 @@ CMakeFiles/databridge.dir/src/main.c.o: \
  /home/joshua101/Documents/400level\ folder/Projects/c/dataBridge/src/main.c \
  /usr/include/stdc-predef.h \
  /home/joshua101/Documents/400level\ folder/Projects/c/dataBridge/include/filehandler.h \
+ /home/joshua101/Documents/400level\ folder/Projects/c/dataBridge/include/json_parser.h \
+ /home/joshua101/Documents/400level\ folder/Projects/c/dataBridge/include/xml_parser.h \
  /usr/include/stdio.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \

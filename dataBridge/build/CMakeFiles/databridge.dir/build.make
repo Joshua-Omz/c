@@ -114,11 +114,56 @@ CMakeFiles/databridge.dir/src/filehandler.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/databridge.dir/src/filehandler.c.s"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/filehandler.c" -o CMakeFiles/databridge.dir/src/filehandler.c.s
 
+CMakeFiles/databridge.dir/src/json_parser.c.o: CMakeFiles/databridge.dir/flags.make
+CMakeFiles/databridge.dir/src/json_parser.c.o: /home/joshua101/Documents/400level\ folder/Projects/c/dataBridge/src/json_parser.c
+CMakeFiles/databridge.dir/src/json_parser.c.o: CMakeFiles/databridge.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/joshua101/Documents/400level folder/Projects/c/dataBridge/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/databridge.dir/src/json_parser.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/databridge.dir/src/json_parser.c.o -MF CMakeFiles/databridge.dir/src/json_parser.c.o.d -o CMakeFiles/databridge.dir/src/json_parser.c.o -c "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/json_parser.c"
+
+CMakeFiles/databridge.dir/src/json_parser.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/databridge.dir/src/json_parser.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/json_parser.c" > CMakeFiles/databridge.dir/src/json_parser.c.i
+
+CMakeFiles/databridge.dir/src/json_parser.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/databridge.dir/src/json_parser.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/json_parser.c" -o CMakeFiles/databridge.dir/src/json_parser.c.s
+
+CMakeFiles/databridge.dir/src/xml_parser.c.o: CMakeFiles/databridge.dir/flags.make
+CMakeFiles/databridge.dir/src/xml_parser.c.o: /home/joshua101/Documents/400level\ folder/Projects/c/dataBridge/src/xml_parser.c
+CMakeFiles/databridge.dir/src/xml_parser.c.o: CMakeFiles/databridge.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/joshua101/Documents/400level folder/Projects/c/dataBridge/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/databridge.dir/src/xml_parser.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/databridge.dir/src/xml_parser.c.o -MF CMakeFiles/databridge.dir/src/xml_parser.c.o.d -o CMakeFiles/databridge.dir/src/xml_parser.c.o -c "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/xml_parser.c"
+
+CMakeFiles/databridge.dir/src/xml_parser.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/databridge.dir/src/xml_parser.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/xml_parser.c" > CMakeFiles/databridge.dir/src/xml_parser.c.i
+
+CMakeFiles/databridge.dir/src/xml_parser.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/databridge.dir/src/xml_parser.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/xml_parser.c" -o CMakeFiles/databridge.dir/src/xml_parser.c.s
+
+CMakeFiles/databridge.dir/src/validator.c.o: CMakeFiles/databridge.dir/flags.make
+CMakeFiles/databridge.dir/src/validator.c.o: /home/joshua101/Documents/400level\ folder/Projects/c/dataBridge/src/validator.c
+CMakeFiles/databridge.dir/src/validator.c.o: CMakeFiles/databridge.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/joshua101/Documents/400level folder/Projects/c/dataBridge/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/databridge.dir/src/validator.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/databridge.dir/src/validator.c.o -MF CMakeFiles/databridge.dir/src/validator.c.o.d -o CMakeFiles/databridge.dir/src/validator.c.o -c "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/validator.c"
+
+CMakeFiles/databridge.dir/src/validator.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/databridge.dir/src/validator.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/validator.c" > CMakeFiles/databridge.dir/src/validator.c.i
+
+CMakeFiles/databridge.dir/src/validator.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/databridge.dir/src/validator.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/home/joshua101/Documents/400level folder/Projects/c/dataBridge/src/validator.c" -o CMakeFiles/databridge.dir/src/validator.c.s
+
 # Object files for target databridge
 databridge_OBJECTS = \
 "CMakeFiles/databridge.dir/src/main.c.o" \
 "CMakeFiles/databridge.dir/src/greeting.c.o" \
-"CMakeFiles/databridge.dir/src/filehandler.c.o"
+"CMakeFiles/databridge.dir/src/filehandler.c.o" \
+"CMakeFiles/databridge.dir/src/json_parser.c.o" \
+"CMakeFiles/databridge.dir/src/xml_parser.c.o" \
+"CMakeFiles/databridge.dir/src/validator.c.o"
 
 # External object files for target databridge
 databridge_EXTERNAL_OBJECTS =
@@ -126,10 +171,15 @@ databridge_EXTERNAL_OBJECTS =
 databridge: CMakeFiles/databridge.dir/src/main.c.o
 databridge: CMakeFiles/databridge.dir/src/greeting.c.o
 databridge: CMakeFiles/databridge.dir/src/filehandler.c.o
+databridge: CMakeFiles/databridge.dir/src/json_parser.c.o
+databridge: CMakeFiles/databridge.dir/src/xml_parser.c.o
+databridge: CMakeFiles/databridge.dir/src/validator.c.o
 databridge: CMakeFiles/databridge.dir/build.make
 databridge: CMakeFiles/databridge.dir/compiler_depend.ts
+databridge: /usr/lib/x86_64-linux-gnu/libjansson.so
+databridge: /usr/lib/x86_64-linux-gnu/libxml2.so
 databridge: CMakeFiles/databridge.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/home/joshua101/Documents/400level folder/Projects/c/dataBridge/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Linking C executable databridge"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/home/joshua101/Documents/400level folder/Projects/c/dataBridge/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "Linking C executable databridge"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/databridge.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
